@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: Aquifer Depletion Simulator
+type: software
+authors:
+  - given-names: Robert
+    family-names: Green
+    orcid: https://orcid.org/0009-0002-9097-1021
+license: Apache-2.0
+version: 0.1.0
