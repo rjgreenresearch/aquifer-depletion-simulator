@@ -1,0 +1,238 @@
+Aquifer Depletion Simulator — Compound Resource Depletion Analysis of the Ogallala (High Plains) Aquifer System
+Copyright (c) 2026 Robert J. Green
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this software except in compliance with the License.
+You may obtain a copy of the License at:
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+----------------------------------------------------------------------
+                             Apache License
+                       Version 2.0, January 2004
+                    http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship made available under the
+      License, as indicated by a copyright notice that is included in or
+      attached to the work.
+
+      "Derivative Works" shall mean any work that is based on the Work
+      and for which the modifications represent, as a whole, an original
+      work of authorship. For the purposes of this License, Derivative
+      Works shall not include works that remain separable from the Work.
+
+      "Contribution" shall mean any work of authorship submitted to the
+      Licensor for inclusion in the Work by the copyright owner or by an
+      individual or Legal Entity authorized to submit on behalf of the
+      copyright owner.
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by the Licensor.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work. If You institute patent litigation against any entity
+      alleging that the Work constitutes direct or contributory patent
+      infringement, then any patent licenses granted to You under this
+      License for that Work shall terminate as of the date such litigation
+      is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or Derivative
+          Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute
+          must include a readable copy of the attribution notices
+          contained within such NOTICE file, in at least one of the
+          following places: within a NOTICE text file distributed as
+          part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works;
+          or, within a display generated by the Derivative Works.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing
+      the origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, you may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, you may act only
+      on your own behalf and on your sole responsibility, not on behalf
+      of any other Contributor, and only if you agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+----------------------------------------------------------------------
+
+ADDITIONAL PROJECT-SPECIFIC TERMS
+----------------------------------
+
+1. DATA PROVENANCE AND SOURCE TRANSPARENCY
+This software parameterises its domain time series from published statistics
+sourced from the following U.S. federal government databases:
+
+  - U.S. Geological Survey (USGS) High Plains Water-Level Monitoring Study,
+    including USGS Circular 1487 (McGuire, 2023) and predecessor publications
+  - USGS Water Resources REST API (api.waterdata.usgs.gov), which replaced
+    the decommissioned NWIS legacy API in Fall 2025
+  - U.S. Department of Agriculture National Agricultural Statistics Service
+    (USDA NASS) Census of Agriculture and Land Values surveys
+  - U.S. Department of Agriculture Economic Research Service (USDA ERS)
+    rural population and agricultural economics data
+  - U.S. Environmental Protection Agency Safe Drinking Water Information
+    System (EPA SDWIS) rural water system compliance data
+  - U.S. Fish and Wildlife Service (USFWS) species status assessment data
+
+All source data is in the public domain as a product of the U.S. federal
+government. This software does not redistribute raw data files; users must
+obtain data directly from the authoritative sources listed above. The USGS
+loader module (usgs_loader.py) documents the new API endpoint and provides
+code for both the new REST API and published statistics fallback.
+
+2. RESEARCH REPRODUCIBILITY
+Domain calibration parameters embedded in the domain modules are documented
+inline with their source citations. All parameters are configurable and
+documented in the module docstrings. Publications using output from this
+software must cite the specific software version, domain calibration sources,
+and scenario parameters used to produce the reported results.
+
+3. NO ENVIRONMENTAL OR RESOURCE MANAGEMENT ADVICE
+This software produces a research instrument for academic analysis of
+aquifer system compound fragility. The Compound Depletion Index (CDI),
+irreversibility factor calculations, scenario projections, and effective
+discount rate estimates produced by this software are not environmental
+advice, resource management recommendations, regulatory guidance, legal
+opinions, or water rights assessments. They are model outputs calibrated
+to a theoretical framework and should be interpreted only in that context.
+
+4. USGS API MIGRATION NOTICE
+As of Fall 2025, the legacy USGS National Water Information System API
+at waterservices.usgs.gov has been decommissioned. Users of this software
+should obtain USGS groundwater level data from the new Water Resources REST
+API at api.waterdata.usgs.gov. The companion usgs_loader.py module includes
+updated code for the new endpoint. Cached data files from the legacy API
+that contain HTML error pages (rather than RDB data) will be detected and
+the module will fall back to published monitoring statistics automatically.
+
+5. TRADEMARK NOTICE
+"Aquifer Depletion Simulator," "Compound Depletion Index," and "Mutual
+Threshold Saturation" as applied to this research programme are designations
+of Robert J. Green. This license does not grant permission to use these
+designations in a way that suggests endorsement or institutional affiliation
+without explicit written permission.
+
+6. NO WARRANTY
+This software is provided on an "AS IS" basis, without warranties or
+conditions of any kind. The author makes no warranty that the CDI values,
+scenario projections, or irreversibility factor calculations are accurate,
+complete, or suitable for any regulatory, legal, or resource management
+purpose. The scenario engine uses parameterised shock values that reflect
+the author's interpretation of published data; users should review and
+adjust these parameters for their specific analytical contexts.
+
+7. GOVERNMENT USE
+U.S. federal and state agencies — including but not limited to the USGS,
+USDA, EPA, Bureau of Reclamation, and state water boards — may use, modify,
+and distribute this software without fee under the terms of the Apache 2.0
+license. Use by state water management agencies in conservation planning
+is explicitly encouraged.
+
+8. CITATION OBLIGATION
+Users of this software in academic, policy, technical, or regulatory
+publications must cite the project using the citation information provided
+in CITATION.cff and reproduced in the README. The companion working paper
+(Green, 2026, target: Ecological Economics) must be cited in any publication
+that relies on the Compound Depletion Index, irreversibility factors, or
+scenario projections produced by this tool.
